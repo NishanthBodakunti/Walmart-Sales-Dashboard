@@ -1,4 +1,4 @@
-# Vishnu's Walmart-Sales-Dashboard.
+# Bodakunti Nishanth's Walmart-Sales-Dashboard.
 
 ## Problem Statement
 
